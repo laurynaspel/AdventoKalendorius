@@ -6,19 +6,45 @@
     justify-content: center;
     margin-bottom: 10px;
     border: 2px solid #F5D58F;
+    overflow: hidden;
+    border-radius: 20px;
 }
-.card>img{
-    width: 15.7vw;
+
+.card>img {
+    width: 15.6vw;
     height: 20vh;
     position: absolute;
     z-index: -1;
+
 }
+
 .open {
     display: flex;
     flex-direction: column;
     align-items: start;
     justify-content: space-between;
     background-color: transparent;
+}
+
+.open>.cardid {
+    padding: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-top: 10px;
+    margin-left: 10px;
+    background-color: #ECC576;
+    border-radius: 10px;
+    color: black;
+    font-size: 20px;
+}
+
+.open>.cardtext {
+    align-items: center;
+    justify-self: center;
+    display: flex;
+    margin-bottom: 4vh;
+    font-size: 24px;
+    text-shadow: 0 0 11px #ce5937;
 }
 
 .closed {

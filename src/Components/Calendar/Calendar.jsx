@@ -1,6 +1,8 @@
 import { useState } from "react"
 import CalendarCard from "../CalendarCard/CalendarCard"
 import data from "../../data/data.js"
+import './Calendar.css'
+
 
 function Calendar() {
     const [cards, setCards] = useState(data)
@@ -13,9 +15,12 @@ function Calendar() {
 
     return (
         <>
-            {cards.map(card => (
-                <CalendarCard key={card.id} card={card} onOpen={openCard} />
-            ))}
+            <main>
+
+                {cards.map(card => (
+                    <CalendarCard key={card.id} card={card} onOpen={openCard} />
+                ))}
+            </main>
         </>
     )
 }

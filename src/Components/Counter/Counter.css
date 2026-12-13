@@ -1,12 +1,13 @@
-aside{
+aside {
     display: flex;
     justify-content: space-between;
+    background-color: #2D0D10;
 }
 
-aside > button{
+aside>button {
     align-self: end;
 }
 
-.countertext{
+.countertext {
     display: flex;
 }

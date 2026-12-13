@@ -1,3 +1,5 @@
+import './CalendarCard.css'
+
 function CalendarCard({ card, onOpen }) {
     return (
         <button

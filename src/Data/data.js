@@ -144,3 +144,5 @@ const data = [
         status: false
     }
 ];
+
+export default data

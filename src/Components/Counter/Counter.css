@@ -1,0 +1,12 @@
+aside{
+    display: flex;
+    justify-content: space-between;
+}
+
+aside > button{
+    align-self: end;
+}
+
+.countertext{
+    display: flex;
+}

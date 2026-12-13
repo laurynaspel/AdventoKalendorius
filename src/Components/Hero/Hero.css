@@ -1,0 +1,27 @@
+.hero {
+    display: flex;
+    justify-content: space-between;
+}
+
+.heroimg {
+    display: flex;
+    align-self: flex-end;
+    flex-direction: column;
+}
+
+.hero img {
+    width: 200px;
+}
+
+.herotext {
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    width: 200px;
+}
+
+h3 {
+    width: 300px;
+}

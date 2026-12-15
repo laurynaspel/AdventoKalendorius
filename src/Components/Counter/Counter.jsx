@@ -1,17 +1,16 @@
 import './Counter.css'
 
-function Counter() {
-
+function Counter({ cards }) {
 
     return (
         <>
             <aside>
                 <div className="countertext">
-                    <p>Iš viso: </p><hr />
-                    <p>Atidaryta: </p><hr />
-                    <p>Liko: </p><hr />
+                    <p>Iš viso: {cards.length}</p><hr />
+                    <p>Atidaryta: {cards.filter(card => card.status).length}</p><hr />
+                    <p>Liko: {cards.filter(card => !card.status).length}</p>
                 </div>
-                <button>Pradėti iš naujo</button>
+                <button onClick={reset}>Pradėti iš naujo</button>
             </aside>
         </>
     )

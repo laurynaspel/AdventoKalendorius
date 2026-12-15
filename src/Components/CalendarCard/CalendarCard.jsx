@@ -6,12 +6,12 @@ function CalendarCard({ card, onOpen }) {
             className={`card ${card.status ? "open" : "closed"}`}
             onClick={() => onOpen(card.id)}
             disabled={card.status}
+            style={{backgroundImage: card.status ? `url(${card.img})` : ''}}
         >
             {card.status ? (
                 <>
                     <p className="cardid">{card.id}</p>
                     <p className="cardtext">{card.linkejimai}</p>
-                    <img src={card.img} alt="" className="cardimg" />
                 </>
             ) : (
                 <p className="cardid">{card.id}</p>

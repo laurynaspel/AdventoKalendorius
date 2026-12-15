@@ -1,18 +1,10 @@
-import { useState } from "react"
 import CalendarCard from "../CalendarCard/CalendarCard"
-import data from "../../data/data.js"
 import './Calendar.css'
 
 
-function Calendar() {
-    const [cards, setCards] = useState(data)
+function Calendar({cards, openCard}) {
 
-    const openCard = (id) => {
-        setCards(prev =>
-            prev.map(card => (card.id === id ? { ...card, status: true } : card))
-        )
-    }
-
+    
     return (
         <>
             <main>

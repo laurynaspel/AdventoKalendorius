@@ -9,7 +9,11 @@ aside {
 }
 
 aside>button {
-    align-self: end;
+    font-size: 30px;
+    color: #3A0D0E;
+    background-color: #F0D38E;
+    padding: 10px;
+    border-radius: 20px;
 }
 
 .countertext {
@@ -17,4 +21,12 @@ aside>button {
     justify-content: space-between;
     width: 50%;
     font-size: 2.5vh;
+}
+
+span {
+    color: #F0D38E;
+}
+
+hr {
+    border-color: #F0D38E;
 }

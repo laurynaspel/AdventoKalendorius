@@ -9,16 +9,17 @@
     flex-direction: column;
     background-image: url(/public/assets/treebg2.png);
     width: 49vw;
-    height: 25vh;
+    height: 20vh;
     background-position: top;
     background-repeat: repeat-x;
+    margin-right: -20px;
 }
 
 
 .herotext {
     display: flex;
     flex-direction: column;
-    justify-content: space-evenly;
+    justify-content: center;
     padding-left: 2vw;
 }
 

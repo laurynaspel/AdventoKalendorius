@@ -1,5 +1,3 @@
-import treebg from '/assets/treebg.png'
-import treebg2 from '/assets/treebg2.png'
 import './Hero.css'
 
 
@@ -14,7 +12,6 @@ function Hero() {
                     <h3>Kasdien atrask po šiltą palinkėjimą.</h3>
                 </div>
                 <div className="heroimg">
-                    {/* <img src={treebg2} alt="treebg2" /> */}
                 </div>
             </div>
         </>

@@ -13,7 +13,16 @@ function App() {
 
   const openCard = (id) => {
     setCards(prev =>
-      prev.map(card => (card.id === id ? { ...card, status: true } : card))
+      prev.map(card => (card.id === id ? { ...card, status: true } : card)
+      )
+    )
+  }
+
+  const reset = () => {
+    setCards(prev =>
+      prev.map(
+        card => (card.status === true ? { ...card, status: false } : card)
+      )
     )
   }
 
@@ -21,7 +30,7 @@ function App() {
     <>
       <Header />
       <Hero />
-      <Counter cards={cards} />
+      <Counter cards={cards} reset={reset} />
       <Calendar cards={cards} openCard={openCard} />
     </>
   )
